@@ -1,0 +1,153 @@
+[
+  {
+    "company": "Nelson Oil",
+    "url": "https://www.thomastonoil.com/",
+    "prices": [
+      {
+        "price_per_gallon": 5.279,
+        "gallons": 100
+      },
+      {
+        "price_per_gallon": 3.799,
+        "gallons": 100
+      }
+    ]
+  },
+  {
+    "company": "Ace Fueling Llc",
+    "url": "http://ace4oil.com/",
+    "prices": [
+      {
+        "price_per_gallon": 6.05,
+        "gallons": 100
+      },
+      {
+        "price_per_gallon": 5.25,
+        "gallons": 100
+      },
+      {
+        "price_per_gallon": 4.89,
+        "gallons": 100
+      },
+      {
+        "price_per_gallon": 4.85,
+        "gallons": 100
+      },
+      {
+        "price_per_gallon": 4.79,
+        "gallons": 100
+      }
+    ]
+  },
+  {
+    "company": "C R Dampman Fuels Inc",
+    "url": "http://www.crdampman.com/",
+    "prices": [
+      {
+        "price_per_gallon": 7.5,
+        "gallons": 100
+      }
+    ]
+  },
+  {
+    "company": "Awe Oil Company",
+    "url": "http://www.aweoil.com/",
+    "prices": [
+      {
+        "price_per_gallon": 5.99,
+        "gallons": 100
+      },
+      {
+        "price_per_gallon": 5.89,
+        "gallons": 100
+      }
+    ]
+  },
+  {
+    "company": "Donovan Oil Co",
+    "url": "http://www.donovanoilco.com/",
+    "prices": [
+      {
+        "price_per_gallon": 5.29,
+        "gallons": 100
+      }
+    ]
+  },
+  {
+    "company": "Global Co LLC",
+    "url": "https://niteoil.net/",
+    "prices": [
+      {
+        "price_per_gallon": 5.05,
+        "gallons": 150,
+        "conditions": {
+          "minimum_gallons": 150
+        }
+      }
+    ]
+  },
+  {
+    "company": "Crowley Energy",
+    "url": "https://www.crowleyenergy.com/",
+    "prices": [
+      {
+        "price_per_gallon": 3.099,
+        "gallons": 100
+      }
+    ]
+  },
+  {
+    "company": "Main Street Fuels",
+    "url": "http://www.mainstfuel.com/",
+    "prices": [
+      {
+        "price_per_gallon": 3.099,
+        "gallons": 100
+      }
+    ]
+  },
+  {
+    "company": "Aurora Fuel Co",
+    "url": "http://aurorafuelri.com/",
+    "prices": [
+      {
+        "price_per_gallon": 5.04,
+        "gallons": 100
+      }
+    ]
+  },
+  {
+    "company": "Shoreline Petroleum",
+    "url": "https://www.shorelinepetroleum.com/",
+    "prices": [
+      {
+        "price_per_gallon": 5.4,
+        "gallons": 100
+      },
+      {
+        "price_per_gallon": 5.25,
+        "gallons": 100
+      },
+      {
+        "price_per_gallon": 4.9,
+        "gallons": 100
+      },
+      {
+        "price_per_gallon": 4.85,
+        "gallons": 100
+      },
+      {
+        "price_per_gallon": 4.8,
+        "gallons": 100
+      },
+      {
+        "price_per_gallon": 4.75,
+        "gallons": 100
+      },
+      {
+        "price_per_gallon": 4.65,
+        "gallons": 100
+      }
+    ]
+  }
+]
